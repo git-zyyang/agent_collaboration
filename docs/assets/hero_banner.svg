@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Agent Collaboration Banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B1324"/>
+      <stop offset="55%" stop-color="#0F2942"/>
+      <stop offset="100%" stop-color="#0E4453"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#2DD4BF"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="84%" cy="48%" r="36%">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#94A3B8" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect x="4" y="4" width="1192" height="272" rx="20" fill="url(#bg)" stroke="#1E3A5F" stroke-width="1.5"/>
+  <rect x="4" y="4" width="1192" height="272" rx="20" fill="url(#grid)"/>
+  <rect x="4" y="4" width="1192" height="272" rx="20" fill="url(#glow)"/>
+
+  <!-- Top kicker pill -->
+  <rect x="52" y="38" width="276" height="28" rx="14" fill="#133452" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/>
+  <circle cx="70" cy="52" r="4.5" fill="#2DD4BF"/>
+  <text x="84" y="56.5" fill="#BAE6FD" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.1">OPEN-SOURCE CONTROL PLANE</text>
+
+  <!-- Title and subtitle -->
+  <text x="52" y="126" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="50" font-weight="800" letter-spacing="-0.8">Agent Collaboration</text>
+  <rect x="52" y="142" width="110" height="4" rx="2" fill="url(#accent)"/>
+  <text x="52" y="176" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18.5" font-weight="500">Multi-Lane Agent Orchestration  ·  Zero-Loss Receipts  ·  Tiered Autonomy</text>
+
+  <!-- Bottom feature pills -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600">
+    <rect x="52" y="206" width="212" height="32" rx="8" fill="#0F2238" stroke="#334155" stroke-width="1"/>
+    <text x="158" y="226" text-anchor="middle" fill="#E2E8F0">Python 3.10+ · Zero Deps</text>
+
+    <rect x="278" y="206" width="168" height="32" rx="8" fill="#0F2238" stroke="#334155" stroke-width="1"/>
+    <text x="362" y="226" text-anchor="middle" fill="#7DD3FC">5-Lane MCS Flock</text>
+
+    <rect x="460" y="206" width="194" height="32" rx="8" fill="#0F2238" stroke="#334155" stroke-width="1"/>
+    <text x="557" y="226" text-anchor="middle" fill="#5EEAD4">&lt;= 2.8 KB Lossless Bus</text>
+
+    <rect x="668" y="206" width="112" height="32" rx="8" fill="#0F2238" stroke="#334155" stroke-width="1"/>
+    <text x="724" y="226" text-anchor="middle" fill="#FDE68A">MIT License</text>
+  </g>
+
+  <!-- Right-side motif: 5 isolated lanes converging into verified control gate -->
+  <g transform="translate(825, 42)">
+    <rect x="0" y="0" width="328" height="196" rx="16" fill="#091526" fill-opacity="0.72" stroke="#1E3A5F" stroke-width="1.2"/>
+    <text x="20" y="26" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.8">MULTI-LANE ADMISSION</text>
+
+    <!-- 5 lane bars -->
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">
+      <text x="20" y="54" fill="#E2E8F0">interactive</text>
+      <rect x="108" y="43" width="94" height="14" rx="7" fill="#1E293B"/>
+      <rect x="108" y="43" width="32" height="14" rx="7" fill="#38BDF8"/>
+
+      <text x="20" y="84" fill="#E2E8F0">cloud_ro</text>
+      <rect x="108" y="73" width="94" height="14" rx="7" fill="#1E293B"/>
+      <rect x="108" y="73" width="88" height="14" rx="7" fill="#2DD4BF"/>
+
+      <text x="20" y="114" fill="#E2E8F0">local_heavy</text>
+      <rect x="108" y="103" width="94" height="14" rx="7" fill="#1E293B"/>
+      <rect x="108" y="103" width="48" height="14" rx="7" fill="#818CF8"/>
+
+      <text x="20" y="144" fill="#E2E8F0">local_light</text>
+      <rect x="108" y="133" width="94" height="14" rx="7" fill="#1E293B"/>
+      <rect x="108" y="133" width="60" height="14" rx="7" fill="#60A5FA"/>
+
+      <text x="20" y="174" fill="#E2E8F0">gpu_remote</text>
+      <rect x="108" y="163" width="94" height="14" rx="7" fill="#1E293B"/>
+      <rect x="108" y="163" width="60" height="14" rx="7" fill="#F59E0B"/>
+    </g>
+
+    <!-- Converging connectors -->
+    <path d="M 208 50 C 232 50, 232 108, 250 108" fill="none" stroke="#38BDF8" stroke-width="1.5" stroke-opacity="0.75"/>
+    <path d="M 208 80 C 230 80, 230 108, 250 108" fill="none" stroke="#2DD4BF" stroke-width="1.5" stroke-opacity="0.85"/>
+    <path d="M 208 110 L 250 108" fill="none" stroke="#818CF8" stroke-width="1.5" stroke-opacity="0.85"/>
+    <path d="M 208 140 C 230 140, 230 108, 250 108" fill="none" stroke="#60A5FA" stroke-width="1.5" stroke-opacity="0.75"/>
+    <path d="M 208 170 C 232 170, 232 108, 250 108" fill="none" stroke="#F59E0B" stroke-width="1.5" stroke-opacity="0.75"/>
+
+    <!-- Verified gate badge -->
+    <circle cx="282" cy="108" r="28" fill="#0D9488" fill-opacity="0.2" stroke="#2DD4BF" stroke-width="2"/>
+    <path d="M 270 108 L 279 117 L 295 99" fill="none" stroke="#5EEAD4" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="282" y="154" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600">VERIFIED</text>
+  </g>
+</svg>

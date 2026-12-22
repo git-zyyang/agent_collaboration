@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 540" width="1200" height="540" role="img" aria-label="Tiered Autonomy Loop and Human DecisionCard Redlines">
+  <defs>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#475569"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#0D9488"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#D97706"/>
+    </marker>
+    <marker id="arr-rose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 1 1 L 9 5 L 1 9 Z" fill="#BE123C"/>
+    </marker>
+  </defs>
+
+  <!-- Opaque canvas -->
+  <rect x="4" y="4" width="1192" height="532" rx="16" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="40" y="46" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="800">Tiered Autonomy Loop &amp; Human DecisionCard Redlines</text>
+  <text x="40" y="70" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14">Bounded Mechanical Auto-Repair (&lt;= 3 Rounds) with Hard Escalation on Policy &amp; Verification Guardrails</text>
+
+  <!-- Top main workflow box -->
+  <rect x="36" y="92" width="1128" height="252" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+  <text x="56" y="118" fill="#0F766E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.8">AUTONOMOUS EXECUTION ZONE (DETERMINISTIC HARD DEFECTS ONLY)</text>
+
+  <!-- Node 1: TaskSpec + SHA-256 Pin -->
+  <g transform="translate(56, 140)">
+    <rect x="0" y="0" width="166" height="78" rx="10" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.5"/>
+    <text x="83" y="28" text-anchor="middle" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">TaskSpec + Pin</text>
+    <text x="83" y="48" text-anchor="middle" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">SHA-256 hash</text>
+    <text x="83" y="65" text-anchor="middle" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">verify + thresholds</text>
+  </g>
+
+  <line x1="222" y1="179" x2="258" y2="179" stroke="#475569" stroke-width="2" marker-end="url(#arr-slate)"/>
+
+  <!-- Node 2: EXEC -->
+  <g transform="translate(260, 140)">
+    <rect x="0" y="0" width="150" height="78" rx="10" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.6"/>
+    <text x="75" y="28" text-anchor="middle" fill="#1E3A8A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="800">EXEC</text>
+    <text x="75" y="48" text-anchor="middle" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">Run backend task</text>
+    <text x="75" y="64" text-anchor="middle" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">with caller scope</text>
+  </g>
+
+  <line x1="410" y1="179" x2="448" y2="179" stroke="#475569" stroke-width="2" marker-end="url(#arr-slate)"/>
+
+  <!-- Node 3: VERIFY -->
+  <g transform="translate(450, 140)">
+    <rect x="0" y="0" width="174" height="78" rx="10" fill="#EEF2FF" stroke="#4F46E5" stroke-width="1.6"/>
+    <text x="87" y="28" text-anchor="middle" fill="#312E81" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="800">VERIFY</text>
+    <text x="87" y="48" text-anchor="middle" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">Deterministic checks</text>
+    <text x="87" y="64" text-anchor="middle" fill="#4338CA" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">re-check SHA-256</text>
+  </g>
+
+  <line x1="624" y1="179" x2="664" y2="179" stroke="#475569" stroke-width="2" marker-end="url(#arr-slate)"/>
+
+  <!-- Node 4: Decision Diamond (Defects == 0?) -->
+  <g transform="translate(666, 134)">
+    <polygon points="62,0 124,45 62,90 0,45" fill="#FEF3C7" stroke="#D97706" stroke-width="1.6"/>
+    <text x="62" y="41" text-anchor="middle" fill="#92400E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="800">Defects</text>
+    <text x="62" y="57" text-anchor="middle" fill="#92400E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="800">== 0?</text>
+  </g>
+
+  <!-- Yes path -> AUDIT -->
+  <line x1="790" y1="179" x2="844" y2="179" stroke="#0D9488" stroke-width="2.2" marker-end="url(#arr-teal)"/>
+  <rect x="798" y="156" width="36" height="18" rx="4" fill="#CCFBF1"/>
+  <text x="816" y="169" text-anchor="middle" fill="#0F766E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700">YES</text>
+
+  <!-- Node 5: HETEROGENEOUS AUDIT -->
+  <g transform="translate(846, 140)">
+    <rect x="0" y="0" width="166" height="78" rx="10" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.6"/>
+    <text x="83" y="27" text-anchor="middle" fill="#115E59" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="800">AUDIT</text>
+    <text x="83" y="47" text-anchor="middle" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">Independent audit</text>
+    <text x="83" y="63" text-anchor="middle" fill="#0F766E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">callback / router</text>
+  </g>
+
+  <line x1="1012" y1="179" x2="1044" y2="179" stroke="#0D9488" stroke-width="2.2" marker-end="url(#arr-teal)"/>
+
+  <!-- Node 6: DONE -->
+  <g transform="translate(1046, 148)">
+    <rect x="0" y="0" width="96" height="62" rx="31" fill="#0F766E"/>
+    <text x="48" y="30" text-anchor="middle" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="800">DONE</text>
+    <text x="48" y="47" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">Passed</text>
+  </g>
+
+  <!-- No path -> FIX loop back to VERIFY -->
+  <path d="M 728 224 L 728 286 L 690 286" fill="none" stroke="#D97706" stroke-width="2" marker-end="url(#arr-amber)"/>
+  <rect x="738" y="236" width="152" height="36" rx="6" fill="#FFFBEB" stroke="#FCD34D"/>
+  <text x="814" y="251" text-anchor="middle" fill="#92400E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700">NO: round &lt;= 3</text>
+  <text x="814" y="265" text-anchor="middle" fill="#B45309" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2" font-weight="700">&amp; defects drop</text>
+
+  <!-- FIX Box -->
+  <g transform="translate(430, 252)">
+    <rect x="0" y="0" width="258" height="68" rx="10" fill="#FFFBEB" stroke="#D97706" stroke-width="1.6"/>
+    <text x="129" y="24" text-anchor="middle" fill="#92400E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="800">FIX (Max 3 Rounds)</text>
+    <text x="129" y="43" text-anchor="middle" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">Resume same thread_id with findings</text>
+    <text x="129" y="59" text-anchor="middle" fill="#B45309" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">strictly decreasing defect count</text>
+  </g>
+
+  <!-- Return arrow FIX -> VERIFY -->
+  <path d="M 430 286 L 386 286 L 386 232 L 502 232 L 502 220" fill="none" stroke="#D97706" stroke-width="2" marker-end="url(#arr-amber)"/>
+
+  <!-- Bottom Human DecisionCard Escalation Panel -->
+  <g transform="translate(36, 374)">
+    <rect x="0" y="0" width="1128" height="140" rx="12" fill="#FFF1F2" stroke="#FDA4AF" stroke-width="1.6"/>
+    <rect x="0" y="0" width="8" height="140" rx="4" fill="#BE123C"/>
+
+    <text x="24" y="28" fill="#9F1239" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="800" letter-spacing="0.8">HARD ESCALATION REDLINES  -&gt;  IMMEDIATE PAUSE + HUMAN DECISION CARD</text>
+
+    <!-- 5 Redline Pills (left 820px) -->
+    <g transform="translate(24, 42)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600">
+      <rect x="0" y="0" width="254" height="36" rx="8" fill="#FFFFFF" stroke="#FECDD3"/>
+      <text x="12" y="22" fill="#9F1239">1. verify_changed (SHA-256 diff)</text>
+
+      <rect x="268" y="0" width="276" height="36" rx="8" fill="#FFFFFF" stroke="#FECDD3"/>
+      <text x="280" y="22" fill="#9F1239">2. Core judgment / author conflict</text>
+
+      <rect x="558" y="0" width="246" height="36" rx="8" fill="#FFFFFF" stroke="#FECDD3"/>
+      <text x="570" y="22" fill="#9F1239">3. External write / privacy export</text>
+
+      <rect x="0" y="46" width="388" height="36" rx="8" fill="#FFFFFF" stroke="#FECDD3"/>
+      <text x="12" y="68" fill="#9F1239">4. Cross-family reviewer verdict disagreement</text>
+
+      <rect x="402" y="46" width="402" height="36" rx="8" fill="#FFFFFF" stroke="#FECDD3"/>
+      <text x="414" y="68" fill="#9F1239">5. Token budget, wall clock, or flat defects</text>
+    </g>
+
+    <!-- Right DecisionCard Output Box -->
+    <g transform="translate(852, 20)">
+      <rect x="0" y="0" width="256" height="104" rx="10" fill="#9F1239"/>
+      <text x="128" y="28" text-anchor="middle" fill="#FFE4E6" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="800">PAUSE -&gt; DecisionCard</text>
+      <text x="128" y="50" text-anchor="middle" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">jobs/&lt;id&gt;/decision.json</text>
+      <text x="128" y="72" text-anchor="middle" fill="#FECDD3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">Inspect via: agent-collaboration cards</text>
+      <text x="128" y="90" text-anchor="middle" fill="#FECDD3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">Halts before redline actions</text>
+    </g>
+  </g>
+
+  <!-- Downward escalation lines converging directly onto DecisionCard top edge (x=888..1144, y=394) -->
+  <path d="M 559 320 L 559 356 L 929 356" fill="none" stroke="#BE123C" stroke-width="2" stroke-dasharray="4 3"/>
+  <line x1="929" y1="218" x2="929" y2="392" stroke="#BE123C" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#arr-rose)"/>
+  <rect x="858" y="294" width="142" height="22" rx="6" fill="#FFF1F2" stroke="#FDA4AF"/>
+  <text x="929" y="309" text-anchor="middle" fill="#BE123C" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700">conflict / redline</text>
+</svg>

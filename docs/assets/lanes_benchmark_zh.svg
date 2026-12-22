@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="1200" height="520" role="img" aria-label="扁平 5 槽池与五泳道 MCS 排队调度仿真对比图">
+  <rect x="4" y="4" width="1192" height="512" rx="16" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- 标题栏 -->
+  <text x="40" y="46" fill="#0F172A" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="24" font-weight="800">扁平 5 槽池 vs 五泳道 MCS 排队调度</text>
+  <text x="40" y="70" fill="#475569" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13.5">可复现 130 笔 golden 离散事件仿真  ·  P90 与最大排队等待时间，越低越好</text>
+
+  <!-- 图例 -->
+  <g transform="translate(866, 32)" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13" font-weight="600">
+    <rect x="0" y="0" width="14" height="14" rx="3" fill="#64748B"/>
+    <text x="22" y="12" fill="#475569">扁平 5 槽池</text>
+    <rect x="136" y="0" width="14" height="14" rx="3" fill="#0D9488"/>
+    <text x="158" y="12" fill="#0F766E">五泳道 MCS</text>
+  </g>
+
+  <!-- 左侧主图面板 -->
+  <rect x="36" y="94" width="796" height="364" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+
+  <!-- 网格线 (x=210 为 0s，x=690 为 40s，每 10s = 120px) -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#64748B">
+    <line x1="210" y1="116" x2="210" y2="418" stroke="#CBD5E1" stroke-width="1.2"/>
+    <text x="210" y="438" text-anchor="middle">0 s</text>
+
+    <line x1="330" y1="116" x2="330" y2="418" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4 4"/>
+    <text x="330" y="438" text-anchor="middle">10 s</text>
+
+    <line x1="450" y1="116" x2="450" y2="418" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4 4"/>
+    <text x="450" y="438" text-anchor="middle">20 s</text>
+
+    <line x1="570" y1="116" x2="570" y2="418" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4 4"/>
+    <text x="570" y="438" text-anchor="middle">30 s</text>
+
+    <line x1="690" y1="116" x2="690" y2="418" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4 4"/>
+    <text x="690" y="438" text-anchor="middle">40 s</text>
+  </g>
+
+  <!-- 第 1 行：interactive (40s -> 0s, -100%) -->
+  <g transform="translate(0, 128)">
+    <text x="196" y="18" text-anchor="end" fill="#0F172A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="700">interactive</text>
+    <text x="196" y="34" text-anchor="end" fill="#64748B" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11.5">共 10 笔</text>
+
+    <rect x="210" y="4" width="480" height="16" rx="4" fill="#64748B"/>
+    <text x="698" y="16.5" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700">40 s</text>
+
+    <text x="218" y="37.5" fill="#0F766E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700">0 s</text>
+
+    <rect x="742" y="10" width="72" height="24" rx="12" fill="#CCFBF1"/>
+    <text x="778" y="26" text-anchor="middle" fill="#0F766E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700">-100%</text>
+  </g>
+
+  <!-- 第 2 行：gpu_remote (40s -> 10s, -75.0%) -->
+  <g transform="translate(0, 186)">
+    <text x="196" y="18" text-anchor="end" fill="#0F172A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="700">gpu_remote</text>
+    <text x="196" y="34" text-anchor="end" fill="#64748B" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11.5">共 10 笔</text>
+
+    <rect x="210" y="4" width="480" height="16" rx="4" fill="#64748B"/>
+    <text x="698" y="16.5" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700">40 s</text>
+
+    <rect x="210" y="25" width="120" height="16" rx="4" fill="#0D9488"/>
+    <text x="338" y="37.5" fill="#0F766E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700">10 s</text>
+
+    <rect x="742" y="10" width="72" height="24" rx="12" fill="#CCFBF1"/>
+    <text x="778" y="26" text-anchor="middle" fill="#0F766E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700">-75.0%</text>
+  </g>
+
+  <!-- 第 3 行：cloud_ro (34s -> 10s, -70.6%) -->
+  <g transform="translate(0, 244)">
+    <text x="196" y="18" text-anchor="end" fill="#0F172A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="700">cloud_ro</text>
+    <text x="196" y="34" text-anchor="end" fill="#64748B" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11.5">共 70 笔</text>
+
+    <rect x="210" y="4" width="408" height="16" rx="4" fill="#64748B"/>
+    <text x="626" y="16.5" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700">34 s</text>
+
+    <rect x="210" y="25" width="120" height="16" rx="4" fill="#0D9488"/>
+    <text x="338" y="37.5" fill="#0F766E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700">10 s</text>
+
+    <rect x="742" y="10" width="72" height="24" rx="12" fill="#CCFBF1"/>
+    <text x="778" y="26" text-anchor="middle" fill="#0F766E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700">-70.6%</text>
+  </g>
+
+  <!-- 第 4 行：local_light (34s -> 10s, -70.6%) -->
+  <g transform="translate(0, 302)">
+    <text x="196" y="18" text-anchor="end" fill="#0F172A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="700">local_light</text>
+    <text x="196" y="34" text-anchor="end" fill="#64748B" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11.5">共 10 笔</text>
+
+    <rect x="210" y="4" width="408" height="16" rx="4" fill="#64748B"/>
+    <text x="626" y="16.5" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700">34 s</text>
+
+    <rect x="210" y="25" width="120" height="16" rx="4" fill="#0D9488"/>
+    <text x="338" y="37.5" fill="#0F766E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700">10 s</text>
+
+    <rect x="742" y="10" width="72" height="24" rx="12" fill="#CCFBF1"/>
+    <text x="778" y="26" text-anchor="middle" fill="#0F766E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700">-70.6%</text>
+  </g>
+
+  <!-- 第 5 行：local_heavy (0s -> 0s, 无变化) -->
+  <g transform="translate(0, 360)">
+    <text x="196" y="18" text-anchor="end" fill="#0F172A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="700">local_heavy</text>
+    <text x="196" y="34" text-anchor="end" fill="#64748B" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11.5">共 30 笔</text>
+
+    <text x="218" y="16.5" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700">0 s</text>
+
+    <text x="218" y="37.5" fill="#0F766E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700">0 s</text>
+
+    <rect x="742" y="10" width="72" height="24" rx="12" fill="#E0E7FF"/>
+    <text x="778" y="26" text-anchor="middle" fill="#3730A3" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11.5" font-weight="700">无变化</text>
+  </g>
+
+  <!-- 右侧摘要指标卡 -->
+  <g transform="translate(852, 94)" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif">
+    <rect x="0" y="0" width="312" height="108" rx="12" fill="#FFFFFF" stroke="#99F6E4" stroke-width="1.4"/>
+    <text x="20" y="28" fill="#0F766E" font-size="12.5" font-weight="700" letter-spacing="0.6">交互快车道</text>
+    <text x="20" y="68" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="800">40 s → 0 s</text>
+    <text x="20" y="92" fill="#475569" font-size="12.5">彻底消除批处理造成的队头阻塞</text>
+
+    <rect x="0" y="126" width="312" height="108" rx="12" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.4"/>
+    <text x="20" y="154" fill="#1D4ED8" font-size="12.5" font-weight="700" letter-spacing="0.6">云端只读冷审</text>
+    <text x="20" y="194" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="800">-70.6%</text>
+    <text x="20" y="218" fill="#475569" font-size="12.5">P90 与最大等待从 34 s 降至 10 s</text>
+
+    <rect x="0" y="252" width="312" height="112" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.4"/>
+    <text x="20" y="280" fill="#7DD3FC" font-size="12.5" font-weight="700" letter-spacing="0.6">本地 100% 可复现</text>
+    <text x="20" y="306" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">python3 -m unittest \</text>
+    <text x="20" y="324" fill="#5EEAD4" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">  tests/test_p1_mcs_sim.py -v</text>
+    <text x="20" y="348" fill="#94A3B8" font-size="11.5">golden 负载 · 130 笔 · 重载零回退</text>
+  </g>
+
+  <!-- 底部来源说明 -->
+  <text x="40" y="490" fill="#64748B" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12">数据来源：tests/test_p1_mcs_sim.py 内置 golden 离散事件仿真基准；本组数据中各泳道 P90 与最大排队等待时间一致。</text>
+</svg>

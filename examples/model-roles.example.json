@@ -1,0 +1,9 @@
+{
+  "roles": {
+    "worker_default": {"model": "your-model", "reasoning_effort": "high"}
+  },
+  "isolated_context": {
+    "model_context_window": 128000,
+    "model_auto_compact_token_limit": 100000
+  }
+}

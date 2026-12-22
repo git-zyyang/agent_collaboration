@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Agent Collaboration 多泳道异构智能体协同编排引擎头图">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B1324"/>
+      <stop offset="55%" stop-color="#0F2942"/>
+      <stop offset="100%" stop-color="#0E4453"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#2DD4BF"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="84%" cy="48%" r="36%">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#94A3B8" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect x="4" y="4" width="1192" height="272" rx="20" fill="url(#bg)" stroke="#1E3A5F" stroke-width="1.5"/>
+  <rect x="4" y="4" width="1192" height="272" rx="20" fill="url(#grid)"/>
+  <rect x="4" y="4" width="1192" height="272" rx="20" fill="url(#glow)"/>
+
+  <!-- 顶部标签胶囊 -->
+  <rect x="52" y="38" width="236" height="28" rx="14" fill="#133452" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/>
+  <circle cx="70" cy="52" r="4.5" fill="#2DD4BF"/>
+  <text x="84" y="56.5" fill="#BAE6FD" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="700" letter-spacing="1.2">开源本地多智能体控制面</text>
+
+  <!-- 主标题与中文副标题 -->
+  <text x="52" y="126" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="50" font-weight="800" letter-spacing="-0.8">Agent Collaboration</text>
+  <rect x="52" y="142" width="110" height="4" rx="2" fill="url(#accent)"/>
+  <text x="52" y="177" fill="#CBD5E1" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="19" font-weight="500">五泳道异构编排  ·  零损耗回执总线  ·  分级自治闭环</text>
+
+  <!-- 底部特性标签 -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'PingFang SC', 'Microsoft YaHei', monospace" font-size="12" font-weight="600">
+    <rect x="52" y="206" width="206" height="32" rx="8" fill="#0F2238" stroke="#334155" stroke-width="1"/>
+    <text x="155" y="226" text-anchor="middle" fill="#E2E8F0">Python 3.10+ · 零依赖</text>
+
+    <rect x="272" y="206" width="166" height="32" rx="8" fill="#0F2238" stroke="#334155" stroke-width="1"/>
+    <text x="355" y="226" text-anchor="middle" fill="#7DD3FC">五泳道 MCS 锁</text>
+
+    <rect x="452" y="206" width="196" height="32" rx="8" fill="#0F2238" stroke="#334155" stroke-width="1"/>
+    <text x="550" y="226" text-anchor="middle" fill="#5EEAD4">&lt;= 2.8 KB 零损耗回执</text>
+
+    <rect x="662" y="206" width="124" height="32" rx="8" fill="#0F2238" stroke="#334155" stroke-width="1"/>
+    <text x="724" y="226" text-anchor="middle" fill="#FDE68A">MIT 开源协议</text>
+  </g>
+
+  <!-- 右侧视觉：五条隔离泳道汇入校验控制门 -->
+  <g transform="translate(825, 42)">
+    <rect x="0" y="0" width="328" height="196" rx="16" fill="#091526" fill-opacity="0.72" stroke="#1E3A5F" stroke-width="1.2"/>
+    <text x="20" y="26" fill="#94A3B8" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="12" font-weight="700" letter-spacing="0.8">五泳道隔离准入</text>
+
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">
+      <text x="20" y="54" fill="#E2E8F0">interactive</text>
+      <rect x="108" y="43" width="94" height="14" rx="7" fill="#1E293B"/>
+      <rect x="108" y="43" width="32" height="14" rx="7" fill="#38BDF8"/>
+
+      <text x="20" y="84" fill="#E2E8F0">cloud_ro</text>
+      <rect x="108" y="73" width="94" height="14" rx="7" fill="#1E293B"/>
+      <rect x="108" y="73" width="88" height="14" rx="7" fill="#2DD4BF"/>
+
+      <text x="20" y="114" fill="#E2E8F0">local_heavy</text>
+      <rect x="108" y="103" width="94" height="14" rx="7" fill="#1E293B"/>
+      <rect x="108" y="103" width="48" height="14" rx="7" fill="#818CF8"/>
+
+      <text x="20" y="144" fill="#E2E8F0">local_light</text>
+      <rect x="108" y="133" width="94" height="14" rx="7" fill="#1E293B"/>
+      <rect x="108" y="133" width="60" height="14" rx="7" fill="#60A5FA"/>
+
+      <text x="20" y="174" fill="#E2E8F0">gpu_remote</text>
+      <rect x="108" y="163" width="94" height="14" rx="7" fill="#1E293B"/>
+      <rect x="108" y="163" width="60" height="14" rx="7" fill="#F59E0B"/>
+    </g>
+
+    <path d="M 208 50 C 232 50, 232 108, 250 108" fill="none" stroke="#38BDF8" stroke-width="1.5" stroke-opacity="0.75"/>
+    <path d="M 208 80 C 230 80, 230 108, 250 108" fill="none" stroke="#2DD4BF" stroke-width="1.5" stroke-opacity="0.85"/>
+    <path d="M 208 110 L 250 108" fill="none" stroke="#818CF8" stroke-width="1.5" stroke-opacity="0.85"/>
+    <path d="M 208 140 C 230 140, 230 108, 250 108" fill="none" stroke="#60A5FA" stroke-width="1.5" stroke-opacity="0.75"/>
+    <path d="M 208 170 C 232 170, 232 108, 250 108" fill="none" stroke="#F59E0B" stroke-width="1.5" stroke-opacity="0.75"/>
+
+    <circle cx="282" cy="108" r="28" fill="#0D9488" fill-opacity="0.2" stroke="#2DD4BF" stroke-width="2"/>
+    <path d="M 270 108 L 279 117 L 295 99" fill="none" stroke="#5EEAD4" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="282" y="155" text-anchor="middle" fill="#94A3B8" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="11.5" font-weight="600">已校验</text>
+  </g>
+</svg>

@@ -1,0 +1,9 @@
+{
+  "jobs": [
+    {"name": "prepare", "backend": "shell", "command": ["python3", "-c", "print('ready')"]},
+    {"name": "verify", "backend": "shell", "depends_on": ["prepare"],
+     "command": ["python3", "-c", "assert sum(range(5)) == 10"]},
+    {"name": "report", "backend": "shell", "depends_on": ["verify"],
+     "command": ["python3", "-c", "print('checks passed')"]}
+  ]
+}
